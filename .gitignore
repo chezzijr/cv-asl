@@ -26,6 +26,9 @@ models/*.json
 !data/processed/.gitkeep
 !models/.gitkeep
 
+# Allow pre-trained model to be committed
+!models/static_classifier.pkl
+
 # IDE and editor files
 .vscode/
 .idea/
